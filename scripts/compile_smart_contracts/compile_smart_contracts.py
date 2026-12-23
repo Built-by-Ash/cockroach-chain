@@ -19,6 +19,8 @@ from pathlib import Path
 from shutil import copy, rmtree
 from typing import List, Union
 
+import utils.transport
+import utils.session
 # The path to the main level of the Cosmos EVM repository.
 REPO_PATH = Path(__file__).parent.parent.parent
 
